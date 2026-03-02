@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highland Trust Mortgage Services | Est. 1024 AD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-gold: #d4af37;
+            --brand-navy: #0a192f;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #050b14; color: #e2e8f0; }
+        h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
+        .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #f1d592 50%, #d4af37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass { background: rgba(10, 25, 47, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(212, 175, 55, 0.2); }
+        .satellite-frame { position: relative; overflow: hidden; border: 1px solid #1e293b; box-shadow: 0 0 40px rgba(0,0,0,0.5); }
+        .on-lease-badge { color: #ff0000; font-weight: 900; letter-spacing: -0.05em; text-transform: uppercase; animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .7; } }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 glass top-0 left-0 px-8 py-4 flex justify-between items-center border-b border-white/5">
+        <div class="flex flex-col">
+            <span class="text-2xl font-bold tracking-widest gold-gradient uppercase">Highland Trust</span>
+            <span class="text-[10px] uppercase tracking-[0.4em] text-slate-400">Mortgage Services | Millennium Excellence</span>
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-semibold uppercase tracking-widest text-slate-300">
+            <a href="#heritage" class="hover:text-[#d4af37] transition-colors">Our Heritage</a>
+            <a href="#rates" class="hover:text-[#d4af37] transition-colors">Market Data</a>
+            <a href="#portfolio" class="hover:text-[#d4af37] transition-colors">Portfolio</a>
+            <a href="#contact" class="bg-[#d4af37] text-navy-900 px-4 py-2 text-black font-bold hover:brightness-110 transition-all">Client Portal</a>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 px-8 max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+            <h2 class="text-sm font-bold text-[#d4af37] uppercase tracking-[0.5em] mb-4">Established 1024 AD</h2>
+            <h1 class="text-6xl lg:text-8xl leading-none mb-6 font-bold">Financing the <br><span class="italic text-slate-400 font-light">Future</span> for a Millennium.</h1>
+            <p class="text-lg text-slate-400 max-w-md leading-relaxed mb-8">
+                From feudal land grants to modern blockchain-backed liquidity, Highland Trust has stabilized global markets for over 1,000 years. We offer institutional-grade mortgage solutions with historical precision.
+            </p>
+            <div class="flex space-x-4">
+                <div class="p-4 border border-slate-800 rounded bg-slate-900/50">
+                    <p class="text-2xl font-bold text-white">6.42%</p>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-widest">Avg 30Y Fixed</p>
+                </div>
+                <div class="p-4 border border-slate-800 rounded bg-slate-900/50">
+                    <p class="text-2xl font-bold text-white">$4.2B</p>
+                    <p class="text-[10px] text-slate-500 uppercase tracking-widest">Assets Under Trust</p>
+                </div>
+            </div>
+        </div>
+        <div class="relative">
+            <div class="absolute -inset-4 bg-[#d4af37]/10 blur-3xl rounded-full"></div>
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1000" class="relative rounded-lg shadow-2xl border border-white/10" alt="Institutional Office">
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 bg-[#070e1a] border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h3 class="text-4xl mb-2">Arkansas Asset Spotlight</h3>
+                    <p class="text-slate-500 font-mono text-sm uppercase">Asset ID: HTMS-AR-72202-PULASKI</p>
+                </div>
+                <div class="text-right hidden md:block">
+                    <p class="text-xs text-slate-500 uppercase tracking-tighter">Real-Time Satellite Feed</p>
+                    <p class="text-sm font-mono text-[#d4af37]">LAT: 34.7360° N | LONG: 92.2859° W</p>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-0 rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900">
+                <div class="lg:col-span-3 satellite-frame group">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=1200" 
+                         class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" 
+                         alt="Satellite View of Arkansas Property">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+                    
+                    <div class="absolute bottom-10 left-10">
+                        <h2 class="text-7xl on-lease-badge italic">ON LEASE</h2>
+                        <p class="text-white text-sm tracking-[0.3em] font-bold mt-2 bg-black/50 px-3 py-1 inline-block">SECURED BY HIGHLAND TRUST</p>
+                    </div>
+
+                    <div class="absolute top-6 right-6 flex space-x-2">
+                        <span class="bg-red-600 w-2 h-2 rounded-full animate-ping"></span>
+                        <span class="text-[10px] font-mono text-white/70 uppercase">Live Sensor Data Active</span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 p-10 flex flex-col justify-between">
+                    <div>
+                        <div class="mb-8">
+                            <h4 class="text-xs font-bold text-[#d4af37] uppercase tracking-widest mb-1">Property Address</h4>
+                            <p class="text-2xl font-semibold leading-tight text-white">1221 S Pulaski St,<br>Little Rock, AR 72202</p>
+                        </div>
+
+                        <div class="space-y-6 text-sm text-slate-300">
+                            <p class="leading-relaxed border-l-2 border-[#d4af37] pl-4 italic">
+                                This prime **Duplex** in the heart of the historic Dunbar neighborhood represents a high-yield residential asset. 
+                                Featuring 2,440 square feet of meticulously maintained interior space, the property underwent a total HVAC and electrical 
+                                infrastructure overhaul in 2024.
+                            </p>
+
+                            <div class="grid grid-cols-2 gap-4 border-t border-slate-800 pt-6">
+                                <div>
+                                    <span class="block text-[10px] text-slate-500 uppercase font-bold">Zoning Class</span>
+                                    <span class="text-white">R-4 Multi-Family</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[10px] text-slate-500 uppercase font-bold">Annual Tax (Est)</span>
+                                    <span class="text-white">$3,120.00</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[10px] text-slate-500 uppercase font-bold">Flood Risk</span>
+                                    <span class="text-white italic text-green-500">Minimal (Zone X)</span>
+                                </div>
+                                <div>
+                                    <span class="block text-[10px] text-slate-500 uppercase font-bold">Market Liquidity</span>
+                                    <span class="text-white">High (A+ Rating)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="mt-8 w-full py-4 bg-slate-800 hover:bg-slate-700 transition font-bold text-xs uppercase tracking-widest border border-slate-600 text-white flex justify-center items-center">
+                        <i data-lucide="download" class="w-4 h-4 mr-2"></i> Download Full Appraisal Report
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-8 max-w-7xl mx-auto">
+        <h3 class="text-center text-xs font-bold uppercase tracking-[0.4em] text-slate-500 mb-12">Investor & Buyer Feedback</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-8 bg-slate-900/30 border border-slate-800 rounded-lg">
+                <div class="flex text-yellow-500 mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                <p class="text-slate-400 text-sm italic mb-6">"I've been tracking the Pulaski Street asset for three months. Highland Trust's data transparency made the decision simple. Their historical stability is why I trust them with my portfolio."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-[#d4af37] rounded-full flex items-center justify-center text-black font-bold mr-3 text-xs">JD</div>
+                    <div>
+                        <p class="text-xs font-bold">Jameson D.</p>
+                        <p class="text-[10px] text-slate-600 uppercase">Institutional Buyer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="p-8 bg-slate-900/30 border border-slate-800 rounded-lg">
+                <div class="flex text-yellow-500 mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                <p class="text-slate-400 text-sm italic mb-6">"The satellite integration and real-time lease updates on the Little Rock duplex are impressive. No other mortgage firm provides this level of granular asset data."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-slate-700 rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">ML</div>
+                    <div>
+                        <p class="text-xs font-bold">Maria L.</p>
+                        <p class="text-[10px] text-slate-600 uppercase">Real Estate Analyst</p>
+                    </div>
+                </div>
+            </div>
+            <div class="p-8 bg-slate-900/30 border border-slate-800 rounded-lg">
+                <div class="flex text-yellow-500 mb-4"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                <p class="text-slate-400 text-sm italic mb-6">"Secured my first multi-family loan with Highland Trust. Their heritage is unmatched, but their tech stack is what actually closed the deal. 10/10."</p>
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-slate-700 rounded-full flex items-center justify-center text-white font-bold mr-3 text-xs">SK</div>
+                    <div>
+                        <p class="text-xs font-bold">Samuel K.</p>
+                        <p class="text-[10px] text-slate-600 uppercase">Private Investor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 border-t border-white/5 opacity-40 grayscale hover:grayscale-0 transition-all">
+        <div class="max-w-7xl mx-auto px-8 flex flex-wrap justify-center gap-12 items-center text-sm font-bold tracking-widest uppercase">
+            <span>Fannie Mae</span>
+            <span>Freddie Mac</span>
+            <span>U.S. Dept of Housing</span>
+            <span>Chase Private Client</span>
+            <span>Goldman Sachs Institutional</span>
+        </div>
+    </section>
+
+    <footer class="bg-black py-16 px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <h4 class="text-xl font-bold gold-gradient mb-4 uppercase tracking-widest">Highland Trust</h4>
+                <p class="text-slate-500 text-sm leading-relaxed max-w-sm">
+                    Highland Trust Mortgage Services (HTMS) is a subsidiary of Highland Global Banking, chartered 1024 AD. We operate under the strictest regulatory standards while maintaining the traditions of our founders.
+                </p>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase mb-4 text-white">Institutional</h5>
+                <ul class="text-slate-500 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-[#d4af37]">Global Rates</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37]">Asset Management</a></li>
+                    <li><a href="#" class="hover:text-[#d4af37]">Millennium Ledger</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase mb-4 text-white">Compliance</h5>
+                <ul class="text-slate-500 text-[10px] space-y-2 leading-tight">
+                    <li>NMLS ID: 1024-9999</li>
+                    <li>Equal Housing Opportunity</li>
+                    <li>Privacy Policy & Millennium Trust Act</li>
+                    <li>© 1024-2026 Highland Trust.</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // High-end parallax/scroll logic could be added here
+        console.log("Highland Trust Core Systems: Operational.");
+    </script>
+</body>
+</html>
